@@ -56,6 +56,8 @@ Then open <http://127.0.0.1:8000> in VS Code's integrated browser. Use VS Code f
 - On 2026-10-30, verified the U(2) hierarchy Letter's publication on the APS article page and citation export: **Physical Review B 114, L231116 (2026)**, published October 30, DOI `10.1103/fbz5-mbr4`. Home and Publications now show the final citation. Home and News announce publication. At the owner’s request later that day, removed the October 5 acceptance announcement from News because it duplicated the publication news; the April preprint announcement remains.
 - The October 30 public CV source and validation record are in `../../Archive/Administration/Career Applications/2026-2027/Job Application/organization/2026-11-15-current-files-cleanup/archived/Job Application/CV/build/u2_publication_2026_10_30/`. Both canonical and email-free public CVs use the final citation, “Published Papers,” and published status in the mentoring entry. Both PDFs remain two pages; all four pages were visually checked and the builds are warning-free. The website was previewed in VS Code at desktop and 390 px widths, and all local links/assets passed checks.
 
+- On 2026-12-01, PRB accepted [Unified category description of quantum Hall hierarchy and anyon superconductivity](https://doi.org/10.1103/21fx-x5qc). Home, News, Publications, and the email-free public CV now use the acceptance status and journal DOI. The February preprint announcement retains its arXiv link.
+
 Publish changes to the `main` branch. GitHub Pages serves the repository root.
 Preview changes before publishing, including at a narrow screen width.
 
